@@ -1,0 +1,535 @@
+{
+  "bytes": {
+    "perFile": {
+      "Modern": 157,
+      "Legacy": 92,
+      "Drifter": 31
+    },
+    "total": 280,
+    "fileLimit": 2097152,
+    "batchLimit": 16777216,
+    "withinLimits": true
+  },
+  "intake": [
+    {
+      "source": "Drifter",
+      "parcel": null,
+      "edition": null,
+      "confirmed": [],
+      "problems": [
+        {
+          "page": null,
+          "offset": 0,
+          "end": 12,
+          "reason": "header or byte count outside supported journal format",
+          "bytes": 12
+        }
+      ]
+    },
+    {
+      "source": "Legacy",
+      "parcel": 47,
+      "edition": 1,
+      "confirmed": [
+        1,
+        2
+      ],
+      "problems": []
+    },
+    {
+      "source": "Modern",
+      "parcel": 31,
+      "edition": 2,
+      "confirmed": [
+        1,
+        2
+      ],
+      "problems": []
+    }
+  ],
+  "handoff": {
+    "at129": {
+      "known": true,
+      "field": 11,
+      "channel": 2,
+      "sources": [
+        {
+          "source": "Modern",
+          "parcel": 31,
+          "page": 1,
+          "begin": 22,
+          "end": 38,
+          "digest": "bd16160c9d86b49cbc142beedb14fc5d81434d1200dd51c159b118d08678324c"
+        }
+      ]
+    },
+    "at130": {
+      "known": true,
+      "field": 12,
+      "channel": 2,
+      "sources": [
+        {
+          "source": "Modern",
+          "parcel": 31,
+          "page": 1,
+          "begin": 22,
+          "end": 38,
+          "digest": "bd16160c9d86b49cbc142beedb14fc5d81434d1200dd51c159b118d08678324c"
+        },
+        {
+          "source": "Modern",
+          "parcel": 31,
+          "page": 1,
+          "begin": 59,
+          "end": 72,
+          "digest": "c191231490e61442e30bfe6c0f8f08b42308e171fadad8217e725a34837fb80f"
+        }
+      ]
+    }
+  },
+  "fieldA11": {
+    "complete": false,
+    "sourceProblems": 1,
+    "periods": [
+      {
+        "start": 100,
+        "end": 110,
+        "accepted": 1,
+        "rejected": 0,
+        "status": "complete",
+        "total": 45,
+        "sources": [
+          "Legacy",
+          "Modern"
+        ]
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "accepted": 0,
+        "rejected": 1,
+        "status": "missing",
+        "total": 0,
+        "sources": [
+          "Legacy",
+          "Modern"
+        ]
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "accepted": 1,
+        "rejected": 0,
+        "status": "complete",
+        "total": 66,
+        "sources": [
+          "Legacy",
+          "Modern"
+        ]
+      }
+    ]
+  },
+  "fieldB12": {
+    "complete": true,
+    "sourceProblems": 1,
+    "periods": [
+      {
+        "start": 130,
+        "end": 140,
+        "accepted": 1,
+        "rejected": 0,
+        "status": "complete",
+        "total": 75,
+        "sources": [
+          "Legacy",
+          "Modern"
+        ]
+      },
+      {
+        "start": 140,
+        "end": 150,
+        "accepted": 1,
+        "rejected": 0,
+        "status": "complete",
+        "total": 78,
+        "sources": [
+          "Modern"
+        ]
+      }
+    ]
+  },
+  "trace": [
+    {
+      "time": 105,
+      "ordinal": 1,
+      "sample": {
+        "field": 11,
+        "value": 45,
+        "version": 1
+      },
+      "failure": null,
+      "sources": [
+        "Legacy",
+        "Modern",
+        "Modern",
+        "Modern"
+      ]
+    },
+    {
+      "time": 115,
+      "ordinal": 1,
+      "sample": null,
+      "failure": "measurement copies disagree",
+      "sources": [
+        "Legacy",
+        "Modern"
+      ]
+    },
+    {
+      "time": 125,
+      "ordinal": 1,
+      "sample": {
+        "field": 11,
+        "value": 66,
+        "version": 1
+      },
+      "failure": null,
+      "sources": [
+        "Legacy",
+        "Modern",
+        "Modern",
+        "Modern"
+      ]
+    },
+    {
+      "time": 135,
+      "ordinal": 1,
+      "sample": {
+        "field": 12,
+        "value": 75,
+        "version": 1
+      },
+      "failure": null,
+      "sources": [
+        "Legacy",
+        "Modern",
+        "Modern",
+        "Modern",
+        "Modern"
+      ]
+    },
+    {
+      "time": 145,
+      "ordinal": 1,
+      "sample": {
+        "field": 12,
+        "value": 78,
+        "version": 1
+      },
+      "failure": null,
+      "sources": [
+        "Modern",
+        "Modern",
+        "Modern",
+        "Modern"
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "first": 115,
+      "last": 115,
+      "devices": [
+        71
+      ],
+      "proof": [
+        {
+          "source": "Legacy",
+          "parcel": 47,
+          "page": 1,
+          "begin": 37,
+          "end": 52,
+          "digest": "7272d9bb02846244ddd59d558e48ee9b60cc4bc26ee019011df126b422b1702a"
+        },
+        {
+          "source": "Modern",
+          "parcel": 31,
+          "page": 2,
+          "begin": 97,
+          "end": 112,
+          "digest": "52c6539f97a839f5ec45d5a478d2eea853b2bc36dd35ec4e373da3f24b1990e9"
+        }
+      ],
+      "cases": 1,
+      "reason": "measurement copies disagree"
+    }
+  ],
+  "calibrationRange": {
+    "fieldA": [
+      {
+        "lower": 40,
+        "upper": 50,
+        "count": 1,
+        "origins": [
+          {
+            "source": "Legacy",
+            "parcel": 47,
+            "page": 1,
+            "begin": 22,
+            "end": 37,
+            "digest": "19e788574fcf4b50ef990253538b811e4d97abab39de4da718dce03c940d4a04"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 22,
+            "end": 38,
+            "digest": "bd16160c9d86b49cbc142beedb14fc5d81434d1200dd51c159b118d08678324c"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 38,
+            "end": 59,
+            "digest": "b6de1010112e196a3a6930da4222c0e57c21aa5c75b7cf28dcba6a5523ea8fc8"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 2,
+            "begin": 82,
+            "end": 97,
+            "digest": "ff43cba131d6739f915587daec1e4fed5116f71f6d4b4d27b00b4991cb572d3d"
+          }
+        ]
+      },
+      {
+        "lower": 60,
+        "upper": 70,
+        "count": 1,
+        "origins": [
+          {
+            "source": "Legacy",
+            "parcel": 47,
+            "page": 1,
+            "begin": 52,
+            "end": 67,
+            "digest": "6bb872c7a8e572738163d5b01375a545e4f9fbd0f0943a55d53e5130c3a53ab2"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 22,
+            "end": 38,
+            "digest": "bd16160c9d86b49cbc142beedb14fc5d81434d1200dd51c159b118d08678324c"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 38,
+            "end": 59,
+            "digest": "b6de1010112e196a3a6930da4222c0e57c21aa5c75b7cf28dcba6a5523ea8fc8"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 2,
+            "begin": 112,
+            "end": 127,
+            "digest": "1ba464b176b97bf9e7980395e99e890ca49d2087e263fd8764c4745a1d154c59"
+          }
+        ]
+      }
+    ],
+    "fieldB": [
+      {
+        "lower": 70,
+        "upper": 80,
+        "count": 2,
+        "origins": [
+          {
+            "source": "Legacy",
+            "parcel": 47,
+            "page": 2,
+            "begin": 77,
+            "end": 92,
+            "digest": "e42c98a27394873c2e2038d30dc7423c3aa7694e41b12053e2bc8728da240d9b"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 22,
+            "end": 38,
+            "digest": "bd16160c9d86b49cbc142beedb14fc5d81434d1200dd51c159b118d08678324c"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 38,
+            "end": 59,
+            "digest": "b6de1010112e196a3a6930da4222c0e57c21aa5c75b7cf28dcba6a5523ea8fc8"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 59,
+            "end": 72,
+            "digest": "c191231490e61442e30bfe6c0f8f08b42308e171fadad8217e725a34837fb80f"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 2,
+            "begin": 127,
+            "end": 142,
+            "digest": "c049d8b6d2098554031cc09a4ebb0eb5a13430c3da701093bebdb0bf5d3aba46"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 2,
+            "begin": 142,
+            "end": 157,
+            "digest": "f4b4c856a7c84e0f0dd3b28a3f17d3a255b46089d0a77235238d530a6ae1d7d6"
+          }
+        ]
+      }
+    ]
+  },
+  "impactOfLegacy": {
+    "before": 4,
+    "after": 5,
+    "lost": [],
+    "restored": [
+      {
+        "reading": {
+          "kind": "reading",
+          "serial": 71,
+          "version": 1,
+          "time": 115,
+          "ordinal": 1,
+          "raw": 22
+        },
+        "proof": [
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 22,
+            "end": 38,
+            "digest": "bd16160c9d86b49cbc142beedb14fc5d81434d1200dd51c159b118d08678324c"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 1,
+            "begin": 38,
+            "end": 59,
+            "digest": "b6de1010112e196a3a6930da4222c0e57c21aa5c75b7cf28dcba6a5523ea8fc8"
+          },
+          {
+            "source": "Modern",
+            "parcel": 31,
+            "page": 2,
+            "begin": 97,
+            "end": 112,
+            "digest": "52c6539f97a839f5ec45d5a478d2eea853b2bc36dd35ec4e373da3f24b1990e9"
+          }
+        ]
+      }
+    ]
+  },
+  "seal": {
+    "fieldA": {
+      "sealed": false,
+      "reason": "some inspection intervals remain unresolved"
+    },
+    "fieldB": {
+      "sealed": true,
+      "stamp": "d04b092fd5feab7c74c47a2b7106ef40b4364ee1451558a9baf6ce6de7e8c21e"
+    }
+  },
+  "earlyReport": {
+    "request": {
+      "field": 11,
+      "channel": 2,
+      "from": 100,
+      "to": 130,
+      "step": 10,
+      "require": 1
+    },
+    "origins": [
+      "Modern#p1[22-38]",
+      "Modern#p1[38-59]",
+      "Modern#p2[82-97]",
+      "Modern#p2[97-112]",
+      "Modern#p2[112-127]"
+    ],
+    "replayAfterSupplement": {
+      "ok": false,
+      "reason": "survey conditions do not match the archived decision",
+      "lost": 0
+    },
+    "stillRecheckable": true
+  },
+  "orderIndependence": {
+    "identicalReports": true,
+    "cli": [
+      {
+        "command": "intake",
+        "identical": true
+      },
+      {
+        "command": "coverage",
+        "identical": true
+      },
+      {
+        "command": "coverage",
+        "identical": true
+      },
+      {
+        "command": "trace",
+        "identical": true
+      },
+      {
+        "command": "operation",
+        "identical": true
+      },
+      {
+        "command": "membership",
+        "identical": true
+      },
+      {
+        "command": "membership",
+        "identical": true
+      },
+      {
+        "command": "incidents",
+        "identical": true
+      },
+      {
+        "command": "range",
+        "identical": true
+      },
+      {
+        "command": "statistics",
+        "identical": true
+      },
+      {
+        "command": "source-impact",
+        "identical": true
+      }
+    ],
+    "manifests": [
+      "manifest-a.json",
+      "manifest-b.json"
+    ]
+  }
+}
